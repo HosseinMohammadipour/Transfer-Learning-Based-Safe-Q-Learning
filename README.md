@@ -14,6 +14,8 @@ The code trains an unconstrained source policy with Q-learning, then transfers i
 - `transform.py`: asymmetric state map and revived input transformation
 - `algorithm.py`: TL-SQL training and policy transfer
 - `run_experiments.py`: simulations for both paper examples
+- `results/`: simulation metrics and figures
+- `report/`: Phase 2 related-work report
 
 ## Setup
 
