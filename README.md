@@ -7,6 +7,10 @@ DOI: [10.1016/j.neunet.2026.109685](https://doi.org/10.1016/j.neunet.2026.109685
 
 The code learns an optimal policy on an unconstrained source system with Q-learning, then transfers that policy to a target system with asymmetric state constraints through the revived state and input maps.
 
+## Contributor
+
+- [HosseinMohammadipour](https://github.com/HosseinMohammadipour)
+
 ## Algorithm overview
 
 TL-SQL has two stages:
