@@ -1,0 +1,39 @@
+{
+  "mnn_mse": 3.485389507973314e-06,
+  "iterations": 40,
+  "final_mean_q": 0.9981129781797708,
+  "final_q_delta": 0.006541417505336503,
+  "cnn_mse": 9.115765445985076e-05,
+  "ann_mse": 4.460000351848864e-05,
+  "unsafe_direct": 3,
+  "unsafe_transfer": 0,
+  "n_initials": 6,
+  "b_sweep": [
+    {
+      "b": 15.0,
+      "safety_margin_deg": 0.9264927873997796,
+      "control_energy": 3.6418308206111476,
+      "accumulated_cost": 4.263701207649631,
+      "safe": true
+    },
+    {
+      "b": 20.0,
+      "safety_margin_deg": 0.7318383480799288,
+      "control_energy": 2.876935292653009,
+      "accumulated_cost": 3.4965886316188177,
+      "safe": true
+    },
+    {
+      "b": 25.0,
+      "safety_margin_deg": 0.5737028956971016,
+      "control_energy": 2.4721797733953754,
+      "accumulated_cost": 3.1046051665002046,
+      "safe": true
+    }
+  ],
+  "online_unsafe_steps": 0,
+  "online_final_state_deg": [
+    -0.2645711157095329,
+    0.12070164557181548
+  ]
+}
